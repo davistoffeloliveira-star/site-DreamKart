@@ -1,5 +1,5 @@
 .titulo{
-    color: rgb(50, 55, 203);
+    color: rgb(72, 220, 14);
     font-style: italic;
     font-family: 'Times New Roman', Times, serif;
     font-size: 30px;
@@ -7,14 +7,14 @@
 }
 
 .caixa{
-    background-color: #ff6a00;
+    background-color: #eb0735;
     border-radius: 16px;
 }
 
 .caixa2{
     width: 100px;
     height: 100px;
-    background-color: darkgreen;
+    background-color: rgb(135, 9, 129);
     border-radius: 50px;
     display: flex;
     justify-content: center;
@@ -26,7 +26,7 @@ header{
     display: flex;
     flex-direction: column;
     align-items: center;
-    background-color: rgb(26, 219, 116);
+    background-color: rgb(146, 29, 175);
     width: 100%;
     height: 100%;
     padding: 30px;
@@ -34,7 +34,7 @@ header{
 }
 
 .logo{
-    color:blue;
+    color:rgb(225, 255, 0);
     font-size: 2.5rem;
     font-weight: bold;
     margin-bottom: 1rem;
@@ -43,7 +43,7 @@ header{
 }
 
 .subtitulo{
-    color: blueviolet;
+    color: rgb(255, 242, 0);
     font-size: 1.2rem;
     opacity: 0.9;
     text-shadow: 2px 2px 5px rgb(0, 0, 0.3);
@@ -98,4 +98,57 @@ body{
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
+}
+
+.character{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px,1fr));
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.character-card{
+    background-color: white;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    border-radius: 16px;
+}
+
+
+.character-card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+.character-image{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;  
+}
+
+.character-info{
+    padding: 1.5rem;
+    
+}
+
+.character-info p{
+    font-size: 15px;
+    
+}
+.character-name{
+    color: #ff6b00;
+    margin-bottom: 0.5rem;
+}
+
+.container{
+    padding: 30px;
+
+}
+footer{
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+    margin-top: 2rem;
 }
